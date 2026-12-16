@@ -1,0 +1,4 @@
+timestamp,event_id,description
+2026-01-15T14:35:00+05:30,4688,Training text editor process creation
+2026-01-15T09:02:00Z,4624,Fictional training account successful logon
+2026-01-15T10:00:00+01:00,4625,Fictional training account failed logon
